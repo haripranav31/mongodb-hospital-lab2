@@ -1,0 +1,32 @@
+Expected Work Demonstration
+
+1. Database used:
+MedicalDB
+
+2. Collection used:
+Hospital
+
+3. Main operations performed:
+- insertOne()
+- insertMany()
+- find()
+- projection
+- updateOne()
+- updateMany()
+- deleteOne()
+- deleteMany()
+- sort()
+- limit()
+- skip()
+
+4. Example query:
+db.Hospital.find({ age: { $gt: 40 } })
+
+5. Meaning:
+This query displays patients whose age is greater than 40.
+
+6. Example projection:
+db.Hospital.find({}, { patient_name: 1, disease: 1, _id: 0 })
+
+7. Meaning:
+This displays only patient_name and disease while hiding _id.
